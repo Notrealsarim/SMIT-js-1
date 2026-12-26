@@ -12,7 +12,7 @@ var islM = Number(prompt('enter marks for islamiat'));
 
 
 
-
+//text
 var totalmarks = 700;
 var obmarks = engM + mathsM + urduM + csM + phyM + chemM + islM;
 var totalpercent = (obmarks / totalmarks) * 100;
