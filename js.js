@@ -10,13 +10,27 @@ var phyM = Number(prompt('enter marks for physics'))
 var chemM = Number(prompt('enter marks for chemistry'))
 var islM = Number(prompt('enter marks for islamiat'));
 
+//new. adding grades for each subject
+function grades(x){
+    if(x > 100){return 'cheating'; alert('u fail u cheater')}
+   else if (x >= 90){return 'A'} 
+   else if (x >= 80){return 'B'} 
+   else if (x >= 65){return 'C'} 
+   else if (x >= 50){return 'D'} 
+   
+   else {return 'Ungraded'}
+
+}
 
 
-//text
+
+
+//calculating
 var totalmarks = 700;
 var obmarks = engM + mathsM + urduM + csM + phyM + chemM + islM;
 var totalpercent = (obmarks / totalmarks) * 100;
 
-document.write(namee + ' - ' + rollnum + ' - ' + cClass + '<br>')
-document.write("subject vise: <br>" + "english = " + engM + '<br> maths = ' + mathsM + '<br> urdu = ' + urduM + '<br> computer = ' + csM + '<br> physics = ' + phyM + '<br> chemistry = ' + chemM + '<br> islamiat = ' + islM)
+//docuument write
+document.write('<b>' + namee + ' - ' + rollnum + ' - ' + cClass + '</b><br><br>')
+document.write("<b><i>Subject vise: </i></b><br>" + "english = " + engM + grades(engM) +'<br> maths = ' + mathsM + grades(mathsM) + '<br> urdu = ' + urduM + grades(urduM) + '<br> computer = ' + csM + grades(csM) + '<br> physics = ' + phyM + grades(phyM) + '<br> chemistry = ' + chemM + grades(chemM) + '<br> islamiat = ' + islM + grades(islM) )
 document.write("<br> <br> total marks = " + totalmarks + '<br> obtained marks = ' + obmarks + '<br> total percentage = ' + totalpercent + '%')
