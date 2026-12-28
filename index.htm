@@ -1,13 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Grade tracker</title>
 </head>
+
 <body>
-    <h1>Simple grade tracker</h1>
+    <div class="gradesheet">
+        <h2>report card</h2>
+        <hr>
+        <div class="studentinfo">
+            <p id="studentname">student name</p>
+            <p id="roll">roll</p>
+            <p id="class">class</p>
+        </div>
+    </div>
+
+    <table border:1px style="background-color: lightseagreen; color: white; width: 500px; margin: 20px;">
+        <tr>
+            <th>Subjects</th>
+            <th>Total Marks</th>
+            <th>Marks Obtained</th>
+            <th>Grade</th>
+            <th>%age</th>
+        </tr>
+        <tr>
+            <td >English</td>
+            <td>100</td>
+            <td id="eng">0</td>
+            <td id="engG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Maths</td>
+            <td>100</td>
+            <td id="maths">0</td>
+            <td id="mathsG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Urdu</td>
+            <td>100</td>
+            <td id="urdu">0</td>
+            <td id="urduG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Physics</td>
+            <td>100</td>
+            <td id="phy">0</td>
+            <td id="phyG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Chemistry</td>
+            <td>100</td>
+            <td id="chem">0</td>
+            <td id="chemG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Comp-Sci</td>
+            <td>100</td>
+            <td id="cs">0</td>
+            <td id="csG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Islamiat</td>
+            <td>100</td>
+            <td id="isl">0</td>
+            <td id="islG">A</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><b>Total</b></td>
+            <td id="total"><b>700</b></td>
+            <td id="ob"><b>0</b></td>
+            <td id="totalG"></td>
+            <td id="percent">percentage</td>
+        </tr>
+    </table>
+
+
+
+
+
+
     <script src="js.js"></script>
-    
 </body>
+
 </html>
